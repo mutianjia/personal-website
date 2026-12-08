@@ -29,11 +29,6 @@ export const profile = {
 
 export const basicInfo = [
   { label: '姓　　名', value: '贾木天' },
-  { label: '性　　别', value: '男' },
-  { label: '年　　龄', value: '24岁' },
-  { label: '所在地区', value: '天津' },
-  { label: '毕业院校', value: '天津大学（硕士）/ 华北理工大学（本科）' },
-  { label: '专业方向', value: '土木水利' },
   { label: '联系电话', value: '189-3164-8920' },
   { label: '电子邮箱', value: 'mutianjia_tju@163.com' }
 ]
