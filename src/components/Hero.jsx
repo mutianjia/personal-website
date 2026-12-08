@@ -85,7 +85,7 @@ export default function Hero() {
         <div className="hero__meta">
           <div className="hero__meta-block">
             <span className="hero__meta-label mono">EDU</span>
-            <span className="hero__meta-value">天津大学 · 硕士（保研）</span>
+            <span className="hero__meta-value">天津大学 · 硕士</span>
           </div>
           <div className="hero__meta-block">
             <span className="hero__meta-label mono">FOCUS</span>
