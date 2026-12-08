@@ -120,7 +120,6 @@ export const navLinks = [
   { label: '科研方向', href: '#research' },
   { label: '教育经历', href: '#education' },
   { label: '科研项目', href: '#projects' },
-  { label: '论文专著', href: '#publications' },
   { label: '奖励荣誉', href: '#honors' },
   { label: '联系方式', href: '#contact' }
 ]

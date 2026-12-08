@@ -1,4 +1,4 @@
-import { profile, basicInfo, researchDirections, publications, projects, skills, honors, navLinks } from '../data/content'
+import { profile, basicInfo, researchDirections, projects, skills, honors, navLinks } from '../data/content'
 
 export default function AcademicPage() {
   return (
@@ -132,24 +132,6 @@ export default function AcademicPage() {
                   </p>
                   <p className="academic-list__outcome">成果：{proj.outcome}</p>
                 </div>
-              </li>
-            ))}
-          </ol>
-        </section>
-
-        <div className="academic-divider" />
-
-        {/* 论文专著 */}
-        <section id="publications" className="academic-section">
-          <h2 className="academic-section__title">论文专著</h2>
-          <p className="academic-section__summary">
-            累计发表 SCI 论文 3 篇，普刊 1 篇。代表性论文如下：
-          </p>
-          <ol className="academic-list">
-            {publications.map((pub, i) => (
-              <li key={i} className="academic-list__item">
-                <span className="academic-list__num">[{i + 1}]</span>
-                <span>{pub}</span>
               </li>
             ))}
           </ol>
