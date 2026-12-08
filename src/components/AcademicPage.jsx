@@ -43,7 +43,6 @@ export default function AcademicPage() {
             <div className="academic-profile__info">
               <h1 className="academic-profile__name">{profile.name}</h1>
               <p className="academic-profile__name-en">{profile.nameEn}</p>
-              <p className="academic-profile__role">{profile.role}</p>
               <p className="academic-profile__intro">{profile.intro}</p>
             </div>
           </div>
