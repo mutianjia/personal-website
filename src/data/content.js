@@ -27,12 +27,6 @@ export const profile = {
   ]
 }
 
-export const basicInfo = [
-  { label: '姓　　名', value: '贾木天' },
-  { label: '联系电话', value: '189-3164-8920' },
-  { label: '电子邮箱', value: 'mutianjia_tju@163.com' }
-]
-
 export const researchDirections = [
   '寒冷地区 PHC 管桩基础裂缝产生机理及防治措施研究',
   '计算机视觉在工程安全监测中的应用',

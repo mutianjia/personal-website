@@ -1,4 +1,4 @@
-import { profile, basicInfo, researchDirections, projects, skills, honors, navLinks } from '../data/content'
+import { profile, researchDirections, projects, skills, honors, navLinks } from '../data/content'
 
 export default function AcademicPage() {
   return (
@@ -46,23 +46,6 @@ export default function AcademicPage() {
               <p className="academic-profile__intro">{profile.intro}</p>
             </div>
           </div>
-        </section>
-
-        <div className="academic-divider" />
-
-        {/* 基本信息 */}
-        <section className="academic-section">
-          <h2 className="academic-section__title">基本信息</h2>
-          <table className="academic-table">
-            <tbody>
-              {basicInfo.map(item => (
-                <tr key={item.label}>
-                  <td className="academic-table__label">{item.label}</td>
-                  <td className="academic-table__value">{item.value}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
         </section>
 
         <div className="academic-divider" />

@@ -243,36 +243,6 @@ img {
   margin-top: 14px;
 }
 
-/* ===== 基本信息表 ===== */
-.academic-table {
-  width: 100%;
-  border-collapse: collapse;
-}
-
-.academic-table tr {
-  border-bottom: 1px solid var(--border-light);
-}
-
-.academic-table tr:last-child {
-  border-bottom: none;
-}
-
-.academic-table__label {
-  width: 120px;
-  padding: 10px 16px;
-  font-size: 14px;
-  color: var(--text-sub);
-  background: var(--bg-soft);
-  vertical-align: middle;
-  white-space: nowrap;
-}
-
-.academic-table__value {
-  padding: 10px 16px;
-  font-size: 14px;
-  color: var(--text-main);
-}
-
 /* ===== 编号列表 ===== */
 .academic-list {
   list-style: none;
@@ -501,15 +471,6 @@ img {
     width: 120px;
     height: 150px;
     margin: 0 auto;
-  }
-
-  .academic-table__label {
-    width: 90px;
-    padding: 8px 12px;
-  }
-
-  .academic-table__value {
-    padding: 8px 12px;
   }
 
   .academic-main {
