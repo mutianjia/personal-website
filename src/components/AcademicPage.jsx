@@ -13,17 +13,12 @@ export default function AcademicPage() {
               className="academic-brandbar__logo"
             />
           </a>
-          <div className="academic-brandbar__text">
-            <p className="academic-brandbar__cn">天津大学</p>
-            <p className="academic-brandbar__en">Tianjin University</p>
-          </div>
         </div>
       </div>
 
       {/* 顶部导航 */}
       <header className="academic-header">
         <div className="academic-header__inner">
-          <a href="#profile" className="academic-header__name">贾木天</a>
           <nav className="academic-header__nav">
             {navLinks.map(link => (
               <a key={link.href} href={link.href}>{link.label}</a>
@@ -63,7 +58,6 @@ export default function AcademicPage() {
                     <span>{edu.major}</span>
                   </p>
                   <p className="academic-list__period">{edu.period}</p>
-                  <p className="academic-list__courses">主要课程：{edu.courses}</p>
                 </div>
               </li>
             ))}

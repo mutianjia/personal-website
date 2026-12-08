@@ -83,29 +83,6 @@ img {
   display: block;
 }
 
-.academic-brandbar__text {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  border-left: 1px solid var(--border);
-  padding-left: 14px;
-}
-
-.academic-brandbar__cn {
-  font-size: 16px;
-  font-weight: 700;
-  color: var(--primary);
-  letter-spacing: 4px;
-  line-height: 1.2;
-}
-
-.academic-brandbar__en {
-  font-size: 11px;
-  color: var(--text-light);
-  letter-spacing: 1.5px;
-  margin-top: 2px;
-}
-
 /* ===== 顶部导航 ===== */
 .academic-header {
   position: sticky;
@@ -122,20 +99,8 @@ img {
   padding: 14px 24px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   gap: 16px;
-}
-
-.academic-header__name {
-  font-size: 20px;
-  font-weight: 700;
-  color: var(--primary);
-  letter-spacing: 2px;
-  white-space: nowrap;
-}
-
-.academic-header__name:hover {
-  text-decoration: none;
 }
 
 .academic-header__nav {
@@ -306,12 +271,6 @@ img {
   margin-bottom: 4px;
 }
 
-.academic-list__courses {
-  font-size: 13px;
-  color: var(--text-sub);
-  line-height: 1.7;
-}
-
 .academic-list__meta {
   font-size: 13px;
   color: var(--primary);
@@ -431,22 +390,9 @@ img {
     height: 36px;
   }
 
-  .academic-brandbar__text {
-    padding-left: 10px;
-  }
-
-  .academic-brandbar__cn {
-    font-size: 14px;
-    letter-spacing: 2px;
-  }
-
-  .academic-brandbar__en {
-    font-size: 10px;
-  }
-
   .academic-header__inner {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
     gap: 8px;
   }
 
