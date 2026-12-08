@@ -130,9 +130,6 @@ export default function AcademicPage() {
                       <span key={h} className="academic-tag">{h}</span>
                     ))}
                   </p>
-                  {proj.outcome && (
-                    <p className="academic-list__outcome">成果：{proj.outcome}</p>
-                  )}
                 </div>
               </li>
             ))}

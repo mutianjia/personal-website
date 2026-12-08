@@ -366,12 +366,6 @@ img {
   margin-bottom: 6px;
 }
 
-.academic-list__outcome {
-  font-size: 13px;
-  color: var(--primary-dark);
-  font-weight: 500;
-}
-
 /* ===== 标签 ===== */
 .academic-tag {
   display: inline-block;
