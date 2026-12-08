@@ -6,7 +6,7 @@ export const profile = {
   role: '天津大学土木水利硕士',
   age: 24,
   gender: '男',
-  location: '天津',
+  location: '天津市西青区',
   phone: '189-3164-8920',
   email: 'mutianjia_tju@163.com',
   tagline: '以工程技术与数据分析驱动问题解决，为复杂工程场景提供精准的技术支持与创新方案。',

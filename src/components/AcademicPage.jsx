@@ -73,7 +73,6 @@ export default function AcademicPage() {
           <ol className="academic-list">
             {profile.education.map((edu, i) => (
               <li key={i} className="academic-list__item academic-list__item--block">
-                <span className="academic-list__num">[{i + 1}]</span>
                 <div className="academic-list__content">
                   <p className="academic-list__main">
                     <span className="academic-list__school">{edu.school}</span>
