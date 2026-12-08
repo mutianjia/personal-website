@@ -67,21 +67,6 @@ export default function AcademicPage() {
 
         <div className="academic-divider" />
 
-        {/* 科研方向 */}
-        <section id="research" className="academic-section">
-          <h2 className="academic-section__title">科研方向</h2>
-          <ol className="academic-list">
-            {researchDirections.map((dir, i) => (
-              <li key={i} className="academic-list__item">
-                <span className="academic-list__num">[{i + 1}]</span>
-                <span>{dir}</span>
-              </li>
-            ))}
-          </ol>
-        </section>
-
-        <div className="academic-divider" />
-
         {/* 教育经历 */}
         <section id="education" className="academic-section">
           <h2 className="academic-section__title">教育经历</h2>
@@ -98,6 +83,21 @@ export default function AcademicPage() {
                   <p className="academic-list__period">{edu.period}</p>
                   <p className="academic-list__courses">主要课程：{edu.courses}</p>
                 </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <div className="academic-divider" />
+
+        {/* 研究方向 */}
+        <section id="research" className="academic-section">
+          <h2 className="academic-section__title">研究方向</h2>
+          <ol className="academic-list">
+            {researchDirections.map((dir, i) => (
+              <li key={i} className="academic-list__item">
+                <span className="academic-list__num">[{i + 1}]</span>
+                <span>{dir}</span>
               </li>
             ))}
           </ol>

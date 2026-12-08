@@ -109,8 +109,8 @@ export const stats = [
 
 export const navLinks = [
   { label: '个人简介', href: '#profile' },
-  { label: '科研方向', href: '#research' },
   { label: '教育经历', href: '#education' },
+  { label: '研究方向', href: '#research' },
   { label: '科研项目', href: '#projects' },
   { label: '奖励荣誉', href: '#honors' },
   { label: '联系方式', href: '#contact' }
